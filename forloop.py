@@ -50,8 +50,10 @@
 #break
 # list=range(8)
 # for i in list:
-#     if i ==4:
-#         continue    #break 
+#     if i==4:
+#         #continue
+#         #break
+#         pass 
 #     print(i)
 
 # a=int(input("enter a no "))
@@ -65,6 +67,6 @@
 #     if i%2==0:
 #         print(i)    
 
-a=range(1,101)
-for i in a:
-    print(i)
+# a=range(1,101)
+# for i in a:
+#     print(i)
