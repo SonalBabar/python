@@ -29,12 +29,12 @@
 # print(emp1.course)  
 # print(emp1.display(50000)) 
 
-class Student:
-    def __init__(self, name, age):
-        self.name = name
-        self.age = age
-    def display(self, salary):
-        return self.name , self.course, salary   
+# class Student:
+#     def __init__(self, name, age):
+#         self.name = name
+#         self.age = age
+#     def display(self, salary):
+#         return self.name , self.course, salary   
 # s1 = Student("Anu", 20)
 # print(s1.name)
 # print(s1.age)

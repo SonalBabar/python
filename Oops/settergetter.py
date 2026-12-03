@@ -1,11 +1,11 @@
 # class Employee:
-#     __empid=0
+#     __empid=0                         #private variable
     
 #     def setempid(self,empid):
-#         self.__empid=empid
+#         self.__empid=empid            #made this public using assignment
     
 #     def getempid(self):
-#         return self.__empid
+#         return self.__empid           #private value return to public variable created
 
 # emp=Employee()
 # emp.setempid(100)
