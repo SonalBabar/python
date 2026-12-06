@@ -1,0 +1,33 @@
+#area of circle
+# pi=3.14
+# r=eval(input("enter radius for circle"))
+# area=pi*r*r
+# print(area)
+# enter radius for circle2
+# 12.56
+
+#area of traingle
+# b=eval(input("enter breadth for triangle :"))
+# h=eval(input("enter height for triangle :"))
+# area=(b*h)/2
+# print(area)
+# enter breadth for triangle :5
+# enter height for triangle :4
+# 10.0
+
+#area and perimeter of rectangle
+# l=eval(input("enter length :"))
+# b=eval(input("enter breadth :"))
+# area=l*b
+# perimeter=2*l+2*b
+# print(area)
+# print(perimeter)
+# enter length :10
+# enter breadth :2
+# 20
+# 24
+
+
+
+
+
