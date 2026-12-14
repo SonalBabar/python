@@ -1,0 +1,3 @@
+emp_name: Sonal Babar 
+emp_id:101 
+salary=40000

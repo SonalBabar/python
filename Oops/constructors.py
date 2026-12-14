@@ -66,8 +66,22 @@
 # order=Product(101,"Pen stand")
 # print(order.id)
 # print(order.name)
-# print(order.display(100))       
-    
+# print(order.display(100)) 
+
+# class Bank():
+#     def Account(self, name, age, mail):
+#         self.name=name
+#         self.age=age
+#         self.mail=mail
+#         print("Created account successfully")
+#     def Bal(self, balance,deposit,withdraw):
+#         self.balance=balance
+#         self.deposit=deposit
+#         self.withdraw=withdraw
+#         print("your balance is ",self.balance+self.deposit-self.withdraw)
+# obj=Bank()
+# obj.Account("Sonal",20,"sonalbabar@123.gmail.com")
+# obj.Bal(1000,500,100)
 
 
 

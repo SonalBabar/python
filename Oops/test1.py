@@ -99,5 +99,32 @@
 # 24
 
 
+#simple interest
+# principle_amount=eval(input("enter principle amount :"))
+# time=int(input("enter time duration :"))
+# rate_interest=int(input("enter rate of interest :"))
+# simple_interest=(principle_amount*time*rate_interest)/100
+# print(simple_interest)
+# #o/p
+# enter principle amount :1000
+# enter time duration :2
+# enter rate of interest :5
+# 100.0
 
-    
+#greet user
+# name=input("enter name :")
+# print("Good Morning",name)
+
+# pwd=["admin123","12345","sonal@123"]
+# name=["Sonal","Anushka","Namrata"]
+# username=input("enter username ")
+# password=input("enter password ")
+# if username in name:
+#     print(username,"is correct username")      
+# else:
+#     print("invalid username") 
+# if password in pwd:
+#     print(password,"is correct password ")
+# else:
+#     print("invalid password")     
+
