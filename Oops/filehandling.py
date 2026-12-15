@@ -67,4 +67,12 @@
 # else:
 #     print("File does not exists")
 
-
+#bank account 
+name=input("enter account creator name: ")
+age=int(input("enter age of accpount holder: "))
+email=int(input("enter your mail id ror registration: "))
+print(name,"Welcome to SBI")
+deposit=int(input("enter deposit amount: "))
+withdraw=int(input("enter withdrawal amount: "))
+balance=int(input("enter your bank balance: "))
+print(balance-withdraw)
