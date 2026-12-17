@@ -108,4 +108,122 @@
 # elif a>0:
 #     print("no is positive")
 # else:
-#     print("negative no")        
+#     print("negative no") 
+
+#even odd using bitwise
+# a=eval(input("enter a no:"))
+# if(a&1)==0:
+#     print(a,"is even no")
+# else:
+#     print(a,"is odd no")  
+
+#check no is divisible by 5
+# a=eval(input("enter a no:"))
+# if(a%5==0):
+#     print(a,"is divisible by 5")
+# else:
+#     print(a,"not divisible by 5")   
+
+#fixxbuzz divisible by 3 and 5
+# a=eval(input("enter a no:"))
+# if a%3==0:
+#     print("Fizz")
+# elif a%5==0:
+#     print("Buzz")
+# else:
+#     print("FizzBuzz")                      
+
+#greater among 2
+# a=eval(input("enter a no:"))
+# b=eval(input("enter a no:"))
+# if a>b:
+#     print(a, "is greater than",b)
+# else:
+#     print(b,"is greater than",a)    
+
+#smaller from 2
+# a=eval(input("enter a no:"))
+# b=eval(input("enter a no:"))
+# if a<b:
+#     print(a,"is less than ",b)
+# else:
+#     print(b,"is less than",a)    
+
+#min of 3
+# a=eval(input("enter a no:"))
+# b=eval(input("enter a no:"))
+# c=eval(input("enter a no:"))
+# if a<b and a<c:
+#     print(a,"is smaller no among 3")
+# elif b<a and b<c:
+#     print(b,"is lesser among 3") 
+# else:
+#     print(c,"is less among 3")      
+
+#voting eligibility
+# a=eval(input("enter age"))
+# if a>=18:
+#     print("you are eligible for vote")
+# else:
+#     print("You are not eligible ")   
+
+#pass/fail
+# marks=eval(input("enter marks you obtained:"))
+# if marks>=80:
+#     print("A grade")
+# elif marks>=75:
+#     print("B grade")      
+# elif marks>=65:
+#     print("C grade")
+# elif marks>=35:
+#     print("D grade")
+# else:
+#     print("Fail")   
+
+#compare 2 float
+# a=eval(input("enter a no:"))
+# b=eval(input("enter a no:"))
+# if a<b:
+#     print(a,"is lesser float no")     
+# else:
+#     print(b,"is lesser float no")
+
+#profit and loss %
+# buy=eval(input("enter buying price"))
+# sell=eval(input("enter selling price"))
+# a=sell-buy
+# b=(a/buy)*100
+# if a>0:
+#     print("you have profit of",sell-buy,"with percentage of",b,"%")
+# else:
+#     print("you have loss of",buy-sell,"with percentage of",b,"%")
+
+#categorize minor adult and senior
+# age=eval(input("enter age:"))
+# if age<18:
+#     print("Minor")
+# elif age>=18 and age<60:
+#     print("Adult")
+# elif age>=60:
+#     print("Senior")
+# else:
+#     print("Sorry")     
+
+#temperature status
+# temp=eval(input("enter temperature:"))
+# if temp>=20:
+#     print("Warm temperature") 
+# elif temp>30:
+#     print("Hot temperature")
+# else:
+#     print("cold temperature")                 
+
+#vowel or consonant
+# list=['a','e','i','o','u']
+# a=input("enter character:")
+# if a in list:
+#     print(a,"is vowel")
+# else:
+#     print(a,"is consonant")   
+
+#alfabet, special or digit 
