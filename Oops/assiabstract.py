@@ -494,4 +494,32 @@
 # shape=Shape()
 # shape.area()
 #O/p
-# This is salary class        
+#This is area class
+
+# from abc import ABC , abstractmethod
+# class Vehicle():
+#     def __init__(self):
+#         pass
+#     def calculate_fare(self):
+#         print("This is vehicle class")
+# class Car(Vehicle):
+#     def calculate_fare(self):
+#         return super().calculate_fare()
+#         print("This is car fare class") 
+# class Bike(Vehicle):
+#     def calculate_fare(self):
+#         return super().calculate_fare()
+#         print("This is bike fare class")
+# class Bus(Vehicle):
+#     def calculate_fare(self):
+#         return super().calculate_fare()
+#         print("This is bus fare class") 
+# vehicle=Vehicle()
+# vehicle.calculate_fare()
+#O/p
+#This is vehicle class
+
+
+
+
+
