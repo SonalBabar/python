@@ -141,6 +141,7 @@
 
 # from abc import ABC , abstractmethod
 # class Notification():
+     # @abstractmethod
 #     def __init__(self):
 #         pass
 #     def send(self):
@@ -158,5 +159,339 @@
 #O/p
 #this is notification class 
 
+# from abc import ABC , abstractmethod
+# class Database():
+#     @abstractmethod
+#     def __init__(self):
+#         pass
+#     def connect(self):
+#         print("This is database class ")
+# class MySql(Database):
+#     def connect(self):
+#         return super().connect()
+#         print("This is MySql class ")
+# class Oracle(Database):
+#     def connect(self):
+#         return super().connect()
+#         print("This is Oracle class ")
+# oracle=Oracle()
+# oracle.connect() 
+#O/p
+# This is database class                       
 
+# from abc import ABC , abstractmethod
+# class Calculator():
+#     @abstractmethod
+#     def __init__(self):
+#         pass
+# class Add(Calculator):
+#     def display(self):
+#         print("This is addition class operator")
+# class Substract(Calculator):
+#     def display(self):
+#         print("This is substraction class operator") 
+# substract=Substract()
+# substract.display() 
+#O/p
+# This is substraction class operator                  
 
+# from abc import ABC , abstractmethod
+# class Mobile():
+#     @abstractmethod
+#     def __init__(self):
+#         pass
+#     def call(self):
+#         print("This is abstract class ")
+#     def msg(self):
+#         print("This is msg inbox")
+# class Android(Mobile):
+#     def call(self):
+#         print("This is fro android call")
+#     def msg(self):
+#         print("this is for android msg")
+# class IPhone(Mobile):
+#     def call(self):
+#         print("this is for iphone call")
+#     def msg(self):
+#         print("this is for iphone msg")
+# iphone=IPhone()
+# iphone.call()
+# iphone.msg()  
+#O/p
+# this is for iphone call
+#this is for iphone msg                                          
+
+# from abc import ABC , abstractmethod
+# class Restaurant():
+#      @abstractmethod
+#      def __init__(self):
+#           pass
+#      def prepare_food(self):
+#           print("This is Restaurant class")
+#      def calculate_bill(self):
+#           print("Total bill is calculated")     
+# class PizzaRestaurant(Restaurant):
+#      def prepare_food(self):
+#           return super().prepare_food()
+#           print("Praparing order for pizza")
+#      def calculate_bill(self):
+#           return super().calculate_bill()
+#           print("Total bill for pizza is calculated")
+# class BurgerRestaurant(Restaurant):
+#      def prepare_food(self):
+#           return super().prepare_food()
+#           print("Preparing order for burger")
+#      def calculate_bill(self):
+#           return super().calculate_bill()  
+#           print("Total bill for burger is calculated")
+# rest=BurgerRestaurant()
+# rest.prepare_food()
+# rest.calculate_bill()  
+#O/p
+# This is Restaurant class
+#Total bill is calculated     
+
+# from abc import ABC , abstractmethod
+# class Transport():
+#     @abstractmethod
+#     def __init__(self):
+#         pass
+#     def book_ticket(self):
+#         print("This is Ticket booking app")
+#     def calculate_fare(self):
+#         print("This is ticket calcultor")
+# class Bus(Transport):
+#     def book_ticket(self):
+#         return super().book_ticket()
+#         print("This is bus ticket") 
+#     def calculate_fare(self):
+#         return super().calculate_fare()
+#         print("This is bus ticket calculator")
+# class Train(Transport):
+#     def book_ticket(self):
+#         return super().book_ticket()
+#         print("This is train ticket")
+#     def calculate_fare(self):
+#         return super().calculate_fare()
+#         print("This is train ticket calculator")
+# train=Train()
+# train.book_ticket()
+# train.calculate_fare()       
+# O/p
+#This is Ticket booking app
+#This is ticket calcultor                                           
+
+# from abc import ABC , abstractmethod
+# class Course():
+#     @abstractmethod
+#     def __init__(self):
+#         pass
+#     def course_details(self):
+#         print("This is programming course")
+#     def course_fee(self):
+#         print("both having diffrent fees")    
+# class Python_course(Course):
+#     def course_details(self):
+#         return super().course_details()
+#         print("This is python course")
+#     def course_fee(self):
+#         return super().course_fee()
+#         print("Fees for python is 35K")
+# class Java_course(Course):
+#     def course_details(self):
+#         return super().course_details()
+#         print("This is Java course")
+#     def course_fee(self):
+#         return super().course_fee()
+#         print("fee for java is 40K")
+# course=Java_course()
+# course.course_details()
+# course.course_fee()     
+# O/p
+# This is programming course
+# both having diffrent fees                           
+
+# from abc import ABC , abstractmethod
+# class Account():
+#     @abstractmethod
+#     def deposit(self):
+#         print("You deposited 500")
+#     def withdraw(self):
+#         print("You withdrawal 100")
+#     def display_balance(self):
+#         print("Total balance of your account is 1600")
+# class SavingAccount(Account):
+#     def deposit(self):
+#         return super().deposit()
+#         print("You deposited 500 rs")
+#     def withdraw(self):
+#         return super().withdraw()
+#         print("You withdrawal 100 rs ") 
+#     def display_balance(self):
+#         return super().display_balance()
+#         print("Your account balance is 1600 rs")
+# account=SavingAccount()
+# account.deposit()
+# account.withdraw()
+# account.display_balance()
+#O/p
+# You deposited 500
+# You withdrawal 100
+# Total balance of your account is 1600
+
+# from abc import ABC , abstractmethod
+# class Hospital():
+#     @abstractmethod
+#     def __init__(self):
+#         pass
+#     def admit_patient(self):
+#         print("Admit patient")
+#     def discharge_patient(self):
+#         print("Discharged patient")
+# class GovernmentHospital(Hospital):
+#     def admit_patient(self):
+#         return super().admit_patient()
+#         print("Admit patient")
+#     def discharge_patient(self):
+#         return super().discharge_patient()
+#         print("Discharged patient") 
+# class PrivateHospital(Hospital):
+#     def admit_patient(self):
+#         return super().admit_patient()
+#         print("Admit patient")
+#     def discharge_patient(self):
+#         return super().discharge_patient()
+#         print("Discharged patient")
+# hospital=PrivateHospital()
+# hospital.admit_patient()
+# hospital.discharge_patient()   
+#O/p
+# Admit patient
+# Discharged patient             
+
+# from abc import ABC , abstractmethod
+# class School():
+#     @abstractmethod
+#     def __init__(self):
+#         pass
+#     def admission(self):
+#         print("This is admission for school class")
+#     def fee_detail(self):
+#         print("This is fee details for school class")  
+# class PrimarySchool(School):
+#     def admission(self):
+#         return super().admission()
+#         print("This is primary school admission class")
+#     def fee_detail(self):
+#         return super().fee_detail()
+#         print("This is primary school fee detail class") 
+# class HighSchool(School):
+#     def admission(self):
+#         return super().admission()
+#         print("This is high school admission class")
+#     def fee_detail(self):
+#         return super().fee_detail()
+#         print("this is high school fee details class")
+# school=HighSchool()
+# school.admission()
+# school.fee_detail() 
+#O/p
+# This is admission for school class
+# This is fee details for school class                              
+
+# from abc import ABC , abstractmethod
+# class Ticket():
+#      @abstractmethod
+#      def __init__(self):
+#           pass
+#      def book_ticket(self):
+#           print("This is ticketing app")
+#      def cancel_ticket(self):
+#           print("this is cancellation class")
+# class MovieTicket(Ticket):
+#      def book_ticket(self):
+#           return super().book_ticket()
+#           print("This is movie ticketing app")
+#      def cancel_ticket(self):
+#           return super().cancel_ticket()
+#           print("This is movie ticket cancellation class")
+# class FlightTicket(Ticket):
+#      def book_ticket(self):
+#           return super().book_ticket()
+#           print("This is flight ticketing app") 
+#      def cancel_ticket(self):
+#           return super().cancel_ticket()
+#           print("this is flight tickey cancellation class")
+# ticket=FlightTicket()
+# ticket.book_ticket()
+# ticket.cancel_ticket()  
+#O/p
+# This is ticketing app
+#this is cancellation class  
+
+# from abc import ABC , abstractmethod
+# class Animal():
+#     def __init__(self):
+#         pass
+#     def sound(self):
+#         print("this is animal class")
+# class Dog(Animal):
+#     def sound(self):
+#         print("Dog says boww")
+# class Cat(Animal):
+#     def sound(self):
+#         print("Cat says meowww")
+# class Cow(Animal):
+#     def sound(self):
+#         print("Cow says mooo")
+# animal=Animal()
+# animal.sound()                                                                  
+#O/p
+#this is animal class
+
+# from abc import ABC , abstractmethod
+# class Employee():
+#     def __init__(self):
+#         pass
+#     def salary(self):
+#         print("This is salary class")
+# class FullTimeEmployee(Employee):
+#     def salary(self):
+#         return super().salary()
+#         print("this is FullTimeEmployee Salary class")  
+# class PartTimeEmployee(Employee):
+#     def salary(self):
+#         return super().salary()
+#         print("This is PartTimeEmployee salary class")
+# employee=Employee()
+# employee.salary() 
+#O/p
+# This is salary class      
+
+# from abc import ABC , abstractmethod
+# class Shape():
+#     def __init__(self):
+#         pass
+#     def area(self):
+#         print("This is area class")
+# class Circle(Shape):
+#     def area(self,radius):
+#         self.radius=radius
+#         area=3.14*radius*radius
+#         print("Area of circle is :",area)
+# class Square(Shape):
+#     def area(self,side):
+#         self.side=side
+#         area=side*side
+#         print("Area of square is :",area)
+# class Triangle(Shape):
+#     def area(self,len,brd,hgt):
+#         self.len=len
+#         self.brd=brd
+#         self.hgt=hgt
+#         area=self.len*self.brd*self.hgt  
+#         print("Area of traingle is :",area)
+# shape=Shape()
+# shape.area()
+#O/p
+# This is salary class        
