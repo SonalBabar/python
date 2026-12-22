@@ -234,4 +234,94 @@
 # Valid age
 # End of age error program
 
+# try:
+#     a=int(input("enter no: "))
+#     b=int(input("enter no: "))
+# except ValueError:
+#     print("No error")
+# finally:
+#     print(a+b)    
+#     print(a-b)
+#     print(a*b)
+#     print(a/b)
+#     print(a%b)
+#     print("calculator program is ended")   
+#O/p
+# enter no: 10
+# enter no: 2
+# 12
+# 8
+# 20
+# 5.0
+# 0
+# calculator program is ended
+
+# a=[]
+# n=int(input("enter the no of elements you want"))
+# for i in range(n):
+#     b=int(input("enter no: "))
+#     a.append(b)
+# print(a)    
+#O/p
+# enter the no of elements you want5
+# enter no: 10
+# enter no: 25
+# enter no: 35
+# enter no: 86
+# enter no: 95
+# [10, 25, 35, 86, 95]
+
+#RAISE AND CUSTOM EXCEPTION
+# class InvalidAgeError(Exception):
+#     def __init__(self,age):
+#         self.age=age
+#         super().__init__("Invalid age",age,"age must be 18 or above 18")
+# age=int(input("enter age : "))
+# try:
+#     if age<18:
+#         raise InvalidAgeError(age)
+#     print("You are in")
+# except InvalidAgeError as e:
+#     print("Error:",e)
+# except TypeError:
+#     print("add number value only")
+# finally:
+#     print("InvalidAgeError program end")    
+#O/p
+# enter age : 8
+# Error: ('Invalid age', 8, 'age must be 18 or above 18')
+# InvalidAgeError program end
+
+# class ValueError(Exception):
+#     def __init__(self,salary):
+#         self.salary=salary
+#         super().__init__("Invalid value",salary,"value must be integer only")
+# salary=int(input("enter salary: "))
+# try:
+#     if salary<0:
+#         raise ValueError(salary)   
+#     print("Salary is ok")
+# except ValueError as e:
+#     print("Error:",e) 
+# finally:
+#     print("End of ValueError program")  
+#O/p
+# enter salary: -2000
+# Error: ('Invalid value', -2000, 'value must be integer only')
+# End of ValueError program           
+
+# try:
+#     length = int(input("\nHow long should the password be? (minimum 8): "))
+#     a=input("enter password: ")
+#     if length>=8 and length<=8:
+#         print("The Password must be at least 8 characters")
+# except ValueError:
+#     print("Invalid Input. Please enter a number.")
+# finally:
+#     print("end of password setter program")    
+# O/p
+# How long should the password be? (minimum 8): 8
+# enter password: admin123
+# The Password must be at least 8 characters
+# end of password setter program     
 
