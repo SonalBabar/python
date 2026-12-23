@@ -96,4 +96,62 @@
 # s1=Product(1,"Pizza",600)
 # print(s1.p_id,s1.p_name,s1.p_price)        
 #O/p
-#1 Pizza 600
+#1 Pizza 600      
+
+# class Book:
+#     def __init__(self,title,author,pbl_year):
+#         self.title=title
+#         self.author=author
+#         self.pbl_year=pbl_year
+# s1=Book("Shyamachi Aai","Sane Gururji",1936)
+# print(s1.title,s1.author,s1.pbl_year)
+#O/p
+#Shyamachi Aai Sane Gururji 1936                
+
+# class BankAccount:
+#     def set__balance(self,balance,deposit,withdraw):
+#         self.__balance=balance
+#         self.deposit=deposit
+#         self.withdraw=withdraw
+#     def getbalance(self):
+#         return self.__balance
+# bank=BankAccount()
+# bank.set__balance(1000,500,100)
+# print(bank.getbalance(),bank.deposit,bank.withdraw)  
+#O/p
+#1000 500 100   
+
+# class Student:
+#     def set__marks(self,marks):
+#         self.__marks=marks
+#     def getmarks(self):
+#         return self.__marks 
+# stud=Student()
+# stud.set__marks(80)
+# print(stud.getmarks())     
+# O/p
+# 80      
+
+# class User:
+#     def set__username(self,username):
+#         self.__username=username
+#     def getusername(self):
+#         return self.__username
+#     def set__password(self,password):
+#         self.__password=password
+#     def getpassword(self):
+#         return self.__password    
+# user=User()
+# user.set__username("username is:  Sonal_babar")
+# print(user.getusername()) 
+# user.set__password("& password is: admin123")
+# print(user.getpassword())   
+#O/p
+# username is:  Sonal_babar
+# & password is: admin123              
+
+
+
+
+
+        
